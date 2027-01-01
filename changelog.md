@@ -2,6 +2,10 @@
 
 Currently no announcements for this mod.
 
+## 1.7.2
+
+- Hopefully fixed something
+
 ## 1.7.1
 
 - Updated to Geode 6.0.0-beta.3
