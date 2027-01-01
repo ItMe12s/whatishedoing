@@ -60,7 +60,7 @@ class $modify(WebhookPlayLayer, PlayLayer) {
         if (!Mod::get()->getSettingValue<bool>("cheat-detect")) {
             return true;
         }
-        return !m_fields->noclip && !m_isIgnoreDamageEnabled && !m_ignoreDamage &&
+        return !m_fields->noclip && !m_ignoreDamageInAttempt && !m_ignoreDamage &&
             !m_fields->speedhack;
     }
 
